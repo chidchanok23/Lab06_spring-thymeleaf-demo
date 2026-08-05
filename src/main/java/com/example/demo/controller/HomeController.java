@@ -15,7 +15,12 @@ public class HomeController {
 
     @GetMapping("/")
     public String home(Model model) {
-        model.addAttribute("message", "Hello from Thymeleaf with a custom ViewResolver!");
+        model.addAttribute("message", "นางสาวชิดชนก  ชนะพา");
+        model.addAttribute("studentId", "673380033-9");
         return "home"; // resolved by ThymeleafConfig to classpath:/custom-templates/home.html
+    }
+    @GetMapping("/about")
+    public String about() {
+    return "about";
     }
 }
